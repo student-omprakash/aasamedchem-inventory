@@ -2,7 +2,7 @@
 
 A full-stack inventory and order management platform built for the AasaMedChem hackathon assignment. Enables admins to manage chemical product inventory and sellers to browse, search, and place quotations with flexible unit ordering.
 
-**Live URL:** _(Add your Vercel URL here after deployment)_
+**Live URL:** [https://aasamedchem-inventory.vercel.app](https://aasamedchem-inventory.vercel.app)
 
 ---
 
